@@ -35,10 +35,10 @@ Multi-threads
 ** Role Distribution
 
 *** Junho
-To find open source and syntax
-To write code
-Code analysis
-To manage 'Github' Site
+1. To find open source and syntax
+1. To write code
+1. Code analysis
+1. To manage 'Github' Site
 
 *** yaejee
 To find open source and syntax
