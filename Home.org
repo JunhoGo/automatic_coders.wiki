@@ -34,25 +34,20 @@ Multi-threads
 
 ** Role Distribution
 
-#+END_QUOTE
-#+BEGIN_QUOTE
-Junho
+*** Junho
 To find open source and syntax
 To write code
 Code analysis
 To manage 'Github' Site
 
-#+END_QUOTE
-#+BEGIN_QUOTE
-*yaejee*
-* To find open source and syntax
-* To write code
-* Code analysis
-* Presentation
+*** yaejee
+To find open source and syntax
+To write code
+Code analysis
+Presentation
 
-#+END_QUOTE
-#+BEGIN_QUOTE
-Bumsoo
+
+*** Bumsoo
 To find open source and syntax
 To write code
 Code analysis
