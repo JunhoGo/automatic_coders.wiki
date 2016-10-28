@@ -44,7 +44,7 @@ To manage 'Github' Site
 
 #+END_QUOTE
 #+BEGIN_QUOTE
-* yaejee
+*yaejee*
 * To find open source and syntax
 * To write code
 * Code analysis
