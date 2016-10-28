@@ -15,9 +15,22 @@
 
 Utility(=Application) which helps passengers to find seat that would be empty in shortest time.
 
-* ** Required Skills
-* * Socket Programming
-* * Multithreads
-* * JAVA swing GUI
-* * JAVA AudioClip
+** Required Skills
+#+BEGIN_QUOTE
+Socket Programming (making clients)
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+JAVA general syntax
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+JAVA swing
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+Multi-threads
+#+END_QUOTE
+
+
 
