@@ -13,7 +13,4 @@
 
 ** Brief description of project
 
-*** Utility(=Application) which helps passengers to find seat that would be empty in shortest time.
-
-</body>
-</html>
+Utility(=Application) which helps passengers to find seat that would be empty in shortest time.
