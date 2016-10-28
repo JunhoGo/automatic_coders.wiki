@@ -2,9 +2,45 @@
 
 ** Members
 
+#+BEGIN_QUOTE
+#+BEGIN_QUOTE
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 *고준호: 201033093, karezntu@hanmail.net*   
+
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+#+END_QUOTE
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+#+BEGIN_QUOTE
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 *박예지: 200000000, karezntu@hanmail.net*
+
+#+END_QUOTE
+
+#+BEGIN_QUOTE
+#+END_QUOTE
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+#+BEGIN_QUOTE
+
+#+END_QUOTE
+#+BEGIN_QUOTE
 *김범수: 123456789, karezntu@hanmail.net*
+
+#+END_QUOTE
+#+BEGIN_QUOTE
+#+END_QUOTE
+
+#+END_QUOTE
+
 
 ** Main Goal
 1. * 1.Our goal is to help passengers to sit down in shortest time.
