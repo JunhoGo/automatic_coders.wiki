@@ -44,11 +44,11 @@ To manage 'Github' Site
 
 #+END_QUOTE
 #+BEGIN_QUOTE
-yaejee
-To find open source and syntax
-To write code
-Code analysis
-Presentation
+* yaejee
+* To find open source and syntax
+* To write code
+* Code analysis
+* Presentation
 
 #+END_QUOTE
 #+BEGIN_QUOTE
