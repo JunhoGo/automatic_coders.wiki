@@ -1,17 +1,19 @@
 *  Title: How to find seat fast
 
-Members
+*Members*
 
-고준호: 201033093, karezntu@hanmail.net
+*** 고준호: 201033093, karezntu@hanmail.net
+박예지: 
+김범수: 
 
-Main Goal
-1.Our goal is to help passengers to sit down in shortest time.
-2.To send information to server and get information about seats when they would be empty
-3.We will use the lectures what we learned and try to find skills what we would need.
+1. * Main Goal
+1. * 1.Our goal is to help passengers to sit down in shortest time.
+1. * 2.To send information to server and get information about seats when they would be empty
+1. * 3.We will use the lectures what we learned and try to find skills what we would need.
 
-Breif description of project
+Brief description of project
 
-Utility(=Application0 which helps passengers to find seat that would be empty in shortest time.
+Utility(=Application) which helps passengers to find seat that would be empty in shortest time.
 
 </body>
 </html>
