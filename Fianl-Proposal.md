@@ -10,7 +10,7 @@
 
 ***
 
-**3. Main Goal**
+### 3. Main Goal
 To help people sit down as fast as possible and get information the other
 passengers' information about destination station.
 
