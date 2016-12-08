@@ -48,21 +48,29 @@ Multi-threads
 ** Role Distribution
 
 *** Junho
-1. To find open source and syntax
+1. Construct logic
 1. To write code
-1. Code analysis
-1. To manage 'Github' Site
+1. Management for Github
+1. Final report
+
 
 *** yaejee
-1. To find open source and syntax
+1. Construct logic
 1. To write code
-1. Code analysis
-1. Presentation
+1. Make ppt
+1. Give presentation
+1. Entire a graphic(GUI)
+1. Server&client
+1. Code Comments
+
 
 *** Bumsoo
-1. To find open source and syntax
+1. Construct logic
 1. To write code
-1. Code analysis
-1. To make graphical Interface
+1. Entire a graphic(GUI)
+1. Proposal
+1. Make ppt
+1. Code Comments
+
 
 
