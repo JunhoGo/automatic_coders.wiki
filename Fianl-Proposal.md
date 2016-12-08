@@ -38,9 +38,9 @@ It will help modern men (who lives in hectic life) to take a rest.
 ***
 
 ### 8. Roles of Members
-* 김범수: GUI syntax, Java syntax, Checking error
-* 고준호: Java syntax, Checking error, Github Management
-* 박예지: GUI syntax, Server-client, Java syntax, Checking error
+* 김범수: GUI syntax, Java syntax, Checking error, Translating, Finding images
+* 고준호: Java syntax, Checking error, Github Management, Translating
+* 박예지: GUI syntax, Server-client, Java syntax, Checking error, Making Presentation
 * Common: Analyzing and finding open source codes
 
 ***
