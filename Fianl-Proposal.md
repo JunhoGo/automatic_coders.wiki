@@ -23,4 +23,10 @@ can know everybody's destination station and sit down fast.
 
 ***
 
+### 7. Required Technology
+* Use Java swing and awt for GUI
+* Multi-threading - (Socket Programming)
+* Use dynamic GUI
+* Java Syntax
+
 
