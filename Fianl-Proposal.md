@@ -45,4 +45,8 @@ It will help modern men (who lives in hectic life) to take a rest.
 
 ***
 
-
+### 9. Timeline
+* 10.11~10.28: Meeting for designing and finding open source codes
+* 10.30~11.15: Starting GUI frame
+* 11.16~11.30: Modifying and completing GUI frame code and making Server-client 
+* 12.01~12.08: Completing Server-client code and making Demo video
