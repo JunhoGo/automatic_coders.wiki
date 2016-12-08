@@ -29,7 +29,14 @@ can know everybody's destination station and sit down fast.
 * Use dynamic GUI
 * Java Syntax
 
+***
+
 ### 8. Roles of Members
-김범수:
-고준호:
-박예지:
+* 김범수: GUI syntax, Java syntax, Checking error
+* 고준호: Java syntax, Checking error, Github Management
+* 박예지: GUI syntax, Server-client, Java syntax, Checking error
+* Common: Analyzing and finding open source codes
+
+***
+
+
