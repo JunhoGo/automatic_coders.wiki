@@ -37,7 +37,7 @@ It will help modern men (who lives in hectic life) to take a rest.
 
 ***
 
-### 7. Error
+### 7. Error Detection
 If user type the wrong destination(when the typed destination is prior than current station) we shows that typed destination is wrong.
 
 ***
