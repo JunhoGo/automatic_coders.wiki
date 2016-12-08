@@ -23,6 +23,12 @@ can know everybody's destination station and sit down fast.
 
 ***
 
+### 5. Key Features
+When a user get onto the subway, the server finds the seat where we can sit down within fastest time.
+It will help modern men (who lives in hectic life) to take a rest.
+
+***
+
 ### 7. Required Technology
 * Use Java swing and awt for GUI
 * Multi-threading - (Socket Programming)
