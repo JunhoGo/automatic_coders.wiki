@@ -16,7 +16,11 @@ passengers' information about destination station.
 
 ***
 
-**4. Brief Description**
+### 4. Brief Description
+Clients give their destination station information to server, and the server
+give all clients' information to other clients. From this feature, all passengers
+can know everybody's destination station and sit down fast.
 
+***
 
 
