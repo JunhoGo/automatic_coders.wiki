@@ -29,7 +29,17 @@ It will help modern men (who lives in hectic life) to take a rest.
 
 ***
 
-### 7. Required Technology
+### 6. Contents
+
+
+***
+
+### 7. Error
+If user type the wrong destination(when the typed destination is prior than current station) we shows that typed destination is wrong.
+
+***
+
+### 8. Required Technology
 * Use Java swing and awt for GUI
 * Multi-threading - (Socket Programming)
 * Use dynamic GUI
@@ -37,7 +47,7 @@ It will help modern men (who lives in hectic life) to take a rest.
 
 ***
 
-### 8. Roles of Members
+### 9. Roles of Members
 * 김범수: GUI syntax, Java syntax, Checking error, Translating, Finding images
 * 고준호: Java syntax, Checking error, Github Management, Translating
 * 박예지: GUI syntax, Server-client, Java syntax, Checking error, Making Presentation
@@ -45,7 +55,7 @@ It will help modern men (who lives in hectic life) to take a rest.
 
 ***
 
-### 9. Timeline
+### 10. Timeline
 * 10.11~10.28: Meeting for designing and finding open source codes
 * 10.30~11.15: Starting GUI frame
 * 11.16~11.30: Modifying and completing GUI frame code and making Server-client 
