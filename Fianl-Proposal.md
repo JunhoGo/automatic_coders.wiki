@@ -30,10 +30,10 @@ It will help modern men (who lives in hectic life) to take a rest.
 ***
 
 ### 6. Contents
-1. 1.
-1. 2.
-1. 3.
-1. 4.
+1. 1. Input user's destination station information
+1. 2. Show seats where would be empty seat in fastest time
+1. 3. user can see the vacant seat , and then user sit  or just stand in front of seat
+1. 4. user can see the process of going the destination
 
 ***
 
