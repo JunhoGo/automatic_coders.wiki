@@ -1,0 +1,16 @@
+**1. Title**
+ Our title is "**How can I find seat fast?**"
+
+**2. Member Information**
+* 201533634 김범수(beomssoo@naver.com)
+* 201033093 고준호(karezntu@hanmail.net)
+* 201533644 박예지(yeaig@naver.com)
+
+**3. Main Goal**
+To help people sit down as fast as possible and get information the other
+passengers' information about destination station 
+
+4. Brief Description
+
+
+5. Contents
