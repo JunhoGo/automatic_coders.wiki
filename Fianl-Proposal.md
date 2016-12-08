@@ -3,7 +3,7 @@
 
 ***
 
-**2. Member Information**
+### 2. Member Information
 * 201533634 김범수(beomssoo@naver.com)
 * 201033093 고준호(karezntu@hanmail.net)
 * 201533644 박예지(yeaig@naver.com)
