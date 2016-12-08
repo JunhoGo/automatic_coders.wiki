@@ -29,4 +29,7 @@ can know everybody's destination station and sit down fast.
 * Use dynamic GUI
 * Java Syntax
 
-
+### 8. Roles of Members
+김범수:
+고준호:
+박예지:
